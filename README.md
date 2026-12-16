@@ -19,7 +19,7 @@ Using [Elon Musk's tweets](https://data.world/adamhelsinger/elon-musk-tweets-unt
 
 ### Requirements
 
-Python (3.8 <= version <= 3.12)
+Python (3.11 <= version <= 3.12)
 
 ### install
 
