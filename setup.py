@@ -28,11 +28,11 @@ setup(
     url="https://github.com/konbraphat51/AnimatedWordCloud/tree/main",
     packages=find_packages(exclude=["tests", "Docs"]),
     test_suite="tests",
-    python_requires=">=3.8",
+    python_requires=">=3.11",
     package_data={"AnimatedWordCloud": ["Assets/**"]},
     include_package_data=True,
     install_requires=[
-        "Pillow==10.3.0",
+        "Pillow>=13.0.0",
         "numpy",
         "matplotlib",
         "joblib",
@@ -52,6 +52,8 @@ setup(
     classifiers=[
         "Development Status :: 1 - Planning",
         "Programming Language :: Python :: 3",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
         "Intended Audience :: Developers",
         "Intended Audience :: Information Technology",
         "Intended Audience :: Science/Research",
